@@ -1,0 +1,4 @@
+interface:
+  display_name: "Token-Efficient Reasoning"
+  short_description: "Giảm dữ liệu lặp và kiểm chứng kết quả"
+  default_prompt: "Dùng $token-efficient-reasoning để phân tích log, kiểm tra kết luận và báo cáo ngắn gọn."
